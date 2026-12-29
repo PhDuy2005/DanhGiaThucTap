@@ -1,0 +1,16 @@
+\begin{tikzpicture}[uc/.style={ellipse,draw=black!75,fill=blue!3,align=center,font=\footnotesize,text width=32mm,minimum width=44mm,minimum height=10mm,inner sep=1pt},actorlabel/.style={align=center,text width=29mm,font=\scriptsize}]
+\begin{scope}[shift={(0,1.1)}]
+\draw[semithick] (0,0.3) circle (0.15); \draw[semithick] (0,0.15)--(0,-0.28) (-0.24,-0.04)--(0.24,-0.04) (0,-0.28)--(-0.20,-0.58) (0,-0.28)--(0.20,-0.58);
+\node[actorlabel] (a0) at (0,-0.94) {Quản trị viên / Giáo vụ};
+\end{scope}
+\node[uc] (u00) at (0,-1.25) {Yêu cầu sinh đề xuất};
+\node[uc] (u01) at (0,-2.73) {Xem đề xuất};
+\node[uc] (u02) at (0,-4.21) {Phê duyệt đề xuất};
+\node[uc] (u03) at (0,-5.69) {Thực thi đề xuất};
+\coordinate (s0) at (-2.75,-0.56); \draw (a0.south) -- ++(0,-0.20) -| (s0) -- (s0 |- u03.center);
+\draw (s0 |- u00.west) -- (u00.west);
+\draw (s0 |- u01.west) -- (u01.west);
+\draw (s0 |- u02.west) -- (u02.west);
+\draw (s0 |- u03.west) -- (u03.west);
+\draw[black!65] (-3.25,-0.22) rectangle (3.25,-6.43); \node[font=\scriptsize,fill=white] at (0,-0.22) {V4 -- Hỗ trợ lập lịch};
+\end{tikzpicture}

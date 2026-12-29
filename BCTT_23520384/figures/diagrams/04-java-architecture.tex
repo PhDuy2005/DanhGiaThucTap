@@ -1,0 +1,9 @@
+\begin{tikzpicture}[appbox/.style={draw=black!65,rounded corners=2pt,fill=blue!4,align=center,minimum height=12mm,text width=62mm,font=\small},link/.style={<->,>=Latex,thick,draw=black!65}]
+\node[appbox] (web) at (0,0) {Frontend\\Vue.js, TypeScript, PrimeVue};
+\node[appbox] (be) at (0,-2.05) {Backend\\Java, Spring Boot, API và nghiệp vụ};
+\node[appbox,text width=40mm] (db) at (-3.3,-4.1) {MySQL\\Migration: Flyway};
+\node[appbox,text width=40mm,fill=gray!8] (ai) at (3.3,-4.1) {Spring AI / Mô hình AI\\Đề xuất thời khóa biểu};
+\draw[link] (web) -- node[right,font=\footnotesize]{HTTP / API} (be);
+\draw[link] (be) -- (db); \draw[link] (be) -- (ai);
+\node[font=\footnotesize,align=center] at (0,-5.25) {Backend và MySQL có thể chạy bằng Docker Compose (local).};
+\end{tikzpicture}

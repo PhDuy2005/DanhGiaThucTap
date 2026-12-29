@@ -1,68 +1,224 @@
-\section{Nghiên cứu kỹ thuật và thực hiện dự án cá nhân}
+\section{Nghiên cứu kỹ thuật và thực hiện dự án quản lý học sinh}
 
-\subsection{Tuần 3 – Nghiên cứu công nghệ}
+\subsection{Tìm hiểu công nghệ (tuần 3)}
 
-\noindent\textbf{Nội dung:} Ôn tập và tìm hiểu Docker, Bootstrap, Vue.js và Java Spring Boot để chuẩn bị cho dự án quản lý học sinh.
+\noindent\textbf{Thời gian:} 10--16/08/2026.
 
-\noindent\textbf{Kết quả:} Củng cố kiến thức nền tảng về xây dựng frontend, backend và môi trường phát triển ứng dụng web.
+\noindent\textbf{Nội dung:} Ôn tập nội dung hội nhập kỹ thuật, tìm hiểu cấu hình AI Agent, Docker, kiến thức frontend cơ bản và nâng cao. Em ôn tập Bootstrap, Vue.js và Java Spring Boot để chuẩn bị thực hiện bài tập Java. Repository dự án có commit khởi tạo ngày 14/08/2026.
 
-\subsection{Tuần 4–6 – Dự án quản lý học sinh}
+\noindent\textbf{Kết quả:} Củng cố kiến thức về môi trường phát triển, cách tổ chức frontend và backend, chuẩn bị các công cụ cần thiết để bắt đầu bài tập quản lý học sinh.
 
-\noindent\textbf{Nội dung:} Thực hành xây dựng phần mềm quản lý học sinh qua phiên bản 1 và 2; áp dụng quy trình hội nhập kỹ thuật, trao đổi yêu cầu với PM và xử lý Change Request.
+\subsection{Giới thiệu dự án và công nghệ sử dụng}
 
-\noindent\textbf{Khó khăn:} Thiết bị ban đầu có 8 GB RAM, thường gặp tình trạng quá tải khi chạy các công cụ phát triển đồng thời; thời gian chờ nâng cấp ảnh hưởng đến tiến độ thực hành.
+Java-CoBan là dự án bài tập được phát triển trong chương trình thực tập. Ban đầu, hệ thống tập trung vào quản lý thông tin học sinh; sau đó được mở rộng qua các phiên bản để thực hành thêm nghiệp vụ học vụ, thời khóa biểu, sổ đầu bài, thông báo và quản lý thư viện. Mục đích của dự án là vận dụng kiến thức lập trình, phân tích yêu cầu, quản lý thay đổi và kiểm thử trong một bài tập có phạm vi nghiệp vụ tăng dần.
 
-\noindent\textbf{Kết quả:} Rèn luyện kỹ năng tiếp nhận và phân tích yêu cầu, quản lý thay đổi đặc tả, chia nhỏ công việc và tổ chức tài liệu dự án.
+Mã nguồn được lưu tại repository Java-CoBan, nhánh \nolinkurl{training/duyptk/student-management} (Phạm, 2026b). Backend và frontend được tổ chức riêng; backend cung cấp API, frontend sử dụng các API để hiển thị dữ liệu và thực hiện các thao tác nghiệp vụ. Hình \ref{fig:java-functions} tổng hợp các nhóm chức năng theo các giai đoạn mở rộng; hình \ref{fig:java-architecture} mô tả kiến trúc ở mức khái quát, không phải sơ đồ triển khai production. Các hình phân rã và use case dưới đây thể hiện các chức năng tiêu biểu, không phải ma trận phân quyền đầy đủ (Phạm, 2026b, 2026c, 2026d).
 
-Ngoài công việc phát triển, em hỗ trợ hội nhập hai thực tập sinh mới, trong đó có bạn theo hướng DevOps – Network chưa có nhiều kinh nghiệm phát triển phần mềm. Hoạt động này giúp em rèn luyện khả năng giải thích kiến thức phù hợp với nền tảng của người nghe. Em cũng tham gia seminar nghiệp vụ BA và tìm hiểu các khóa học của Anthropic.
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/03-java-functions}
+\caption{Các nhóm chức năng của Java-CoBan theo phiên bản}
+\label{fig:java-functions}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026d).\par}
+\end{figure}
 
-\subsection{Mô tả dự án và công nghệ}
 
-Dự án quản lý học sinh là bài thực hành phát triển ứng dụng web theo yêu cầu được giao trong chương trình thực tập. Quá trình thực hiện tập trung vào phát triển chức năng, quản lý đặc tả, kiểm soát thay đổi và cải thiện chất lượng mã nguồn.
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/04-java-architecture}
+\caption{Kiến trúc khái quát của dự án Java-CoBan}
+\label{fig:java-architecture}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b).\par}
+\end{figure}
 
-\Needspace{13\baselineskip}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.18\textwidth} >{\raggedright\arraybackslash}p{0.35\textwidth} >{\raggedright\arraybackslash}p{0.38\textwidth}@{}}
-\caption{Công nghệ và công cụ đã tiếp cận trong quá trình thực tập}\label{tab:cong-nghe}\\
+
+\begin{table}[htbp]
+\centering
+\caption{Công nghệ và công cụ trong dự án Java-CoBan}
+\label{tab:java-stack}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.21\textwidth}>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}X@{}}
 \toprule
 \textbf{Nhóm} & \textbf{Công nghệ / công cụ} & \textbf{Mục đích} \\
 \midrule
-\endfirsthead
-\toprule
-\textbf{Nhóm} & \textbf{Công nghệ / công cụ} & \textbf{Mục đích} \\
-\midrule
-\endhead
-\midrule
-\endfoot
+Backend & Java, Spring Boot, Gradle & Xây dựng API, xử lý nghiệp vụ và quản lý quá trình build. \\
+Frontend & Vue.js, TypeScript, PrimeVue, Vite & Xây dựng giao diện và tích hợp API. \\
+Dữ liệu & MySQL, Flyway & Lưu trữ dữ liệu và quản lý thay đổi schema. \\
+Môi trường & Docker, Docker Compose & Tổ chức môi trường chạy backend và cơ sở dữ liệu. \\
+Kiểm thử và chất lượng & Postman, Vitest, ESLint, Checkstyle, PMD & Kiểm tra API, kiểm thử frontend và kiểm soát mã nguồn. \\
+Quản lý mã nguồn và triển khai & Git, GitHub Actions, Azure, Vercel & Quản lý phiên bản, tự động hóa kiểm tra và thử nghiệm triển khai demo. \\
+AI & AI Agent, Spring AI & Hỗ trợ phát triển phần mềm và thực hành tích hợp AI vào chức năng gợi ý thời khóa biểu. \\
 \bottomrule
-\endlastfoot
-Backend & Java, Spring Boot; FastAPI (bài tập 1) & Xây dựng API và xử lý nghiệp vụ. \\
-Frontend & Vue.js, Bootstrap & Xây dựng giao diện ứng dụng web. \\
-Môi trường & Docker & Tổ chức môi trường phát triển. \\
-Quản lý công việc & Git, GitLab, Jira, ChatOps & Quản lý phiên bản, nhiệm vụ và trao đổi. \\
-Chất lượng & Lint, Checkstyle, PMD & Kiểm tra quy ước và phân tích mã nguồn. \\
-AI hỗ trợ & AI Agent, skills & Hỗ trợ phân tích, lập kế hoạch, triển khai và kiểm thử. \\
-\end{longtable}
+\end{tabularx}
+\end{table}
 
+\subsection{Phát triển phiên bản 1 và mở rộng phiên bản 2 (tuần 4--6)}
+
+\noindent\textbf{Thời gian:} 17/08--06/09/2026.
+
+\noindent\textbf{Tuần 4 (17--23/08):} Em thực hiện bài tập Java, xây dựng backend quản lý học sinh và xác thực, phát triển các API, bổ sung kiểm thử đơn vị, kiểm thử tích hợp và chức năng xuất dữ liệu CSV. Frontend được khởi tạo bằng Vue, tích hợp chức năng đăng nhập và quản lý thông tin học sinh. Sau khi thực hành các yêu cầu ban đầu, em bắt đầu phân tích yêu cầu mở rộng, viết đặc tả và tìm hiểu cách sử dụng Flyway để quản lý migration cơ sở dữ liệu. Các chức năng về lớp học, phân công giáo viên và điểm danh được xây dựng từng bước.
+
+\noindent\textbf{Tuần 5 (24--30/08):} Tiếp tục mở rộng backend với nghiệp vụ quản lý điểm, yêu cầu sửa điểm, tổng hợp kết quả học tập, quản lý thi lại và vòng đời học kỳ. Em xây dựng dữ liệu mẫu để hỗ trợ kiểm thử, thiết kế giao diện và triển khai các màn hình quản lý năm học, học kỳ, lớp, môn học, phân công giáo viên và điểm danh. Báo cáo ngày 26/08 ghi nhận hoàn thành phần backend theo tiến độ tự đánh giá; frontend tiếp tục được thực hiện trong các ngày sau.
+
+\noindent\textbf{Tuần 6 (31/08--06/09):} Tiếp tục tích hợp các chức năng frontend của phiên bản mở rộng, tập trung vào điểm danh, nhập điểm, bảng điểm, thi lại và phân quyền. Em rà soát các trường hợp truy cập theo vai trò, điều chỉnh thông tin quyền trong JWT và cập nhật tài liệu ma trận quyền. Báo cáo ngày 04/09 ghi nhận triển khai frontend đạt 100\% theo kế hoạch, sau đó chuyển sang giai đoạn kiểm thử và review bài tập.
+
+\noindent\textbf{Kết quả:} Rèn luyện kỹ năng phát triển ứng dụng full-stack, tổ chức API, quản lý dữ liệu và phân quyền. Việc mở rộng từ yêu cầu ban đầu giúp em thực hành phân tích tác động của yêu cầu thay đổi (Change Request), cập nhật đặc tả và kiểm tra tính nhất quán giữa frontend và backend.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/java-v2-detail}
+\caption{Phân rã chức năng phiên bản 2}
+\label{fig:java-v2-detail}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026d).\par}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/java-v2-usecase}
+\caption{Use case tiêu biểu của phiên bản 2}
+\label{fig:java-v2-usecase}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026c).\par}
+\end{figure}
+
+\FloatBarrier
+\subsection{Mở rộng nghiệp vụ học vụ -- phiên bản 3 (tuần 7--9)}
+
+\noindent\textbf{Thời gian:} 07--27/09/2026.
+
+\noindent\textbf{Tuần 7 (07--13/09):} Em kiểm thử phiên bản mở rộng, viết đặc tả cho các yêu cầu tiếp theo và tổ chức lại mã nguồn frontend theo các nhóm nghiệp vụ. Công việc tập trung vào sửa chức năng xuất thống kê, nhập điểm, bổ sung nhập điểm từ Excel, xếp lớp theo quy tắc và xây dựng chức năng thời khóa biểu. Mã nguồn ghi nhận các thay đổi về định mức giảng dạy và quản lý thời khóa biểu trong tuần này.
+
+\noindent\textbf{Tuần 8 (14--20/09):} Tiếp tục hoàn thiện thời khóa biểu, thực hành xây dựng sổ đầu bài và thông báo. Sổ đầu bài gắn với các tiết học, hỗ trợ ghi nhận nội dung và theo dõi trạng thái xử lý; thông báo được mở rộng theo nhóm đối tượng và bổ sung kênh email. Em kiểm thử, sửa lỗi và bổ sung dữ liệu mẫu. Trong tuần, em cũng tham gia các buổi chia sẻ kỹ thuật, gồm GMO AI Day tháng 9 và seminar của VNLab.
+
+\noindent\textbf{Tuần 9 (21--27/09):} Tập trung kiểm thử, review và sửa lỗi các chức năng đã xây dựng. Em kiểm tra dữ liệu mẫu, điều chỉnh nghiệp vụ xếp lớp, tính điểm, nhập điểm, sổ đầu bài và nội dung giao diện. Báo cáo ngày 22--23/09 ghi nhận khó khăn do hệ thống tài liệu build chưa tốt. Cuối giai đoạn, em bắt đầu chuẩn bị cấu hình triển khai bài tập phục vụ demo.
+
+\noindent\textbf{Kết quả:} Tìm hiểu cách xử lý nghiệp vụ có nhiều trạng thái và ràng buộc, cách sử dụng dữ liệu mẫu để kiểm tra luồng chức năng và cách điều chỉnh thiết kế khi phát sinh yêu cầu. Việc kiểm thử và sửa lỗi được tiếp tục ở các tuần sau, không xem các chức năng của phiên bản 3 là đã được nghiệm thu toàn bộ.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/java-v3-detail}
+\caption{Phân rã chức năng phiên bản 3}
+\label{fig:java-v3-detail}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026d).\par}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/java-v3-usecase}
+\caption{Use case tiêu biểu của phiên bản 3}
+\label{fig:java-v3-usecase}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026d).\par}
+\end{figure}
+
+\FloatBarrier
+\subsection{Triển khai demo và ứng dụng AI hỗ trợ xếp thời khóa biểu -- phiên bản 4 (tuần 10--11)}
+
+\noindent\textbf{Thời gian:} 28/09--07/10/2026.
+
+\noindent\textbf{Tuần 10 (28/09--04/10):} Em thực hành triển khai bài tập và sửa luồng CD, tìm hiểu cách tổ chức quy trình build, cấu hình môi trường, kiểm tra trạng thái backend và khởi tạo dữ liệu demo. Mã nguồn ghi nhận cấu hình GitHub Actions, Azure và Vercel; các công việc này phục vụ môi trường thử nghiệm của bài tập. Báo cáo ngày 29/09 ghi nhận tiến độ deploy đạt 100\%, nhưng Dev Note vẫn ghi nhận một số lần kiểm tra cloud chưa được thực hiện hoặc bị chặn, nên không đồng nhất tiến độ báo cáo với xác nhận toàn bộ môi trường triển khai.
+
+Từ ngày 01/10, em bắt đầu mở rộng bài tập bằng chức năng gợi ý thời khóa biểu sử dụng Spring AI. Công việc gồm xác định dữ liệu đầu vào, xây dựng đề xuất của AI, kiểm tra các ràng buộc và thiết kế giao diện cho người dùng xem xét đề xuất. Ngoài ra, em sửa lỗi giao diện và cập nhật chức năng thông báo bằng SSE. Cũng trong tuần 10, em tham gia kiểm thử ở góc độ người dùng cuối đối với ứng dụng học Toán dành cho trẻ em của DU2 (xem mục \ref{sec:du2-testing}).
+
+Trong giai đoạn này, em vận dụng kiến thức từ học phần SE373 đang học tại trường để xây dựng chức năng hỗ trợ đề xuất thời khóa biểu bằng AI. Thông qua việc sử dụng Spring AI, em thực hành tổ chức dữ liệu ngữ cảnh, xây dựng prompt, xử lý đầu ra có cấu trúc (structured output) và kiểm tra tính hợp lệ của kết quả do mô hình sinh ra dựa trên các ràng buộc nghiệp vụ. Đây là cơ hội để em kết nối kiến thức được học tại trường với bài toán thực hành tại doanh nghiệp.
+
+\noindent\textbf{Đầu tuần 11 (05--07/10):} Em tiếp tục sửa lỗi structured response, điều chỉnh prompt và dữ liệu ngữ cảnh phục vụ đề xuất thời khóa biểu, cải thiện thông tin chẩn đoán khi kết quả không đúng cấu trúc và chỉnh sửa giao diện xem xét đề xuất.
+
+\noindent\textbf{Kết quả:} Tiếp cận quy trình CI/CD và cách tích hợp mô hình ngôn ngữ vào một chức năng nghiệp vụ. Em nhận thấy việc mô hình trả về kết quả có cấu trúc không bảo đảm đề xuất đáp ứng đầy đủ các ràng buộc. Do đó, cần kết hợp kiểm tra bằng mã chương trình và xem xét kết quả trước khi sử dụng. Dev Note ghi nhận một số kiểm thử theo phạm vi đã chạy, nhưng chưa có bằng chứng đầy đủ để kết luận chức năng AI đạt yêu cầu trong mọi tình huống hoặc toàn bộ luồng cloud đã được xác minh.
+
+\Needspace{7\baselineskip}
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/java-v4-detail}
+\caption{Phân rã chức năng phiên bản 4}
+\label{fig:java-v4-detail}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026d).\par}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/java-v4-usecase}
+\caption{Use case tiêu biểu của phiên bản 4}
+\label{fig:java-v4-usecase}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026d).\par}
+\end{figure}
+
+\FloatBarrier
+\subsection{Mở rộng phân hệ quản lý thư viện -- phiên bản 5 (tuần 11--13)}
+
+\noindent\textbf{Thời gian:} 08--22/10/2026.
+
+\noindent\textbf{Cuối tuần 11 (08--09/10):} Em xác định yêu cầu, viết đặc tả và xây dựng các chức năng quản lý sách, bản sao sách, in mã vạch, quản lý bạn đọc và thẻ thư viện. Tiếp đó, em phát triển luồng mượn, trả và các thao tác xử lý liên quan. Đây là phần mở rộng của dự án quản lý học sinh, không phải một hệ thống thư viện triển khai cho khách hàng.
+
+\noindent\textbf{Tuần 12 (12--18/10):} Em tiếp tục thực hành nghiệp vụ đặt trước, mượn, trả, gia hạn sách và xử lý tiền phạt; kiểm thử tác vụ định kỳ tính tiền phạt và xử lý đặt trước. Các chức năng giao diện được điều chỉnh, bổ sung tải thẻ thư viện dạng PNG và đọc ảnh QR Code, mã vạch Code 128. Em tạo môi trường kiểm thử, rà soát lỗi phần mềm và các cảnh báo PMD, Checkstyle. Một số kiểm thử backend được sửa và chia nhỏ để phù hợp với giới hạn bộ nhớ khi chạy Gradle.
+
+\noindent\textbf{Tuần 13 (19--25/10):} Em bổ sung luồng tải và thay thế ảnh bìa sách, xử lý lỗi stored XSS ở chức năng in mã vạch, bổ sung giao diện nội quy mượn sách và thống kê tiền phạt bằng ApexCharts. Ngày 22/10, em tiếp tục sửa nghiệp vụ và giao diện sổ đầu bài, đồng thời bắt đầu viết đặc tả cho bài tập quản lý tài liệu. Đây cũng là ngày ghi nhận commit không phải merge cuối cùng của Java-CoBan trong kỳ thực tập.
+
+\noindent\textbf{Kết quả:} Thực hành mô hình hóa vòng đời của đối tượng nghiệp vụ, kiểm tra quy tắc khi thay đổi trạng thái, xử lý dữ liệu đầu vào và cải thiện khả năng sử dụng giao diện. Quá trình sửa lỗi XSS giúp em nhận thức rõ hơn về việc kiểm soát dữ liệu do người dùng nhập khi hiển thị trên trình duyệt. Một số phạm vi đã được kiểm thử tự động; không khẳng định toàn bộ hệ thống đạt nghiệm thu.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/java-v5-detail}
+\caption{Phân rã chức năng phiên bản 5}
+\label{fig:java-v5-detail}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026d).\par}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/java-v5-usecase}
+\caption{Use case tiêu biểu của phiên bản 5}
+\label{fig:java-v5-usecase}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026b, 2026d).\par}
+\end{figure}
+
+\FloatBarrier
 \subsection{Quy trình phát triển có sự hỗ trợ của AI}
 
-Em bước đầu tiếp cận AI-DLC và thực hành tổ chức công việc dựa trên tài liệu đặc tả, kế hoạch và nhật ký phát triển. Thay vì yêu cầu AI sinh mã nguồn trực tiếp từ mô tả ngắn, công việc được tổ chức theo đặc tả, kế hoạch triển khai và tiêu chí kiểm tra. Các thay đổi được ghi nhận trong tài liệu phát triển nhằm duy trì ngữ cảnh giữa các lần làm việc.
+Trong các bài tập, em tổ chức công việc dựa trên đặc tả và kế hoạch triển khai, sử dụng AI Agent để hỗ trợ phân tích, lập trình và kiểm thử. Tài liệu được phân tách theo mục đích: Application Doc mô tả yêu cầu và thiết kế; Dev Plan xác định phạm vi và cách thực hiện; Dev Note ghi nhận thay đổi, kết quả kiểm tra và các vấn đề còn tồn tại.
 
 \begin{itemize}
-
-\item Tiếp nhận yêu cầu và xác định phạm vi, nghiệp vụ cần xử lý.
-
-\item Phân tích yêu cầu, cập nhật đặc tả và lập kế hoạch triển khai.
-
-\item Sử dụng AI Agent hỗ trợ hiện thực hóa kế hoạch; kiểm tra các thay đổi trước khi tích hợp.
-
-\item Thực hiện kiểm thử, kiểm tra quy ước mã nguồn và ghi nhận kết quả trong nhật ký phát triển.
-
+\item Phân tích yêu cầu, xác định phạm vi và cập nhật đặc tả khi có Change Request.
+\item Xây dựng kế hoạch triển khai cho từng nhóm công việc; kiểm tra phạm vi trước khi yêu cầu AI hỗ trợ hiện thực.
+\item Rà soát thay đổi mã nguồn và sử dụng các công cụ kiểm tra tự động để phát hiện lỗi.
+\item Ghi nhận kết quả thực hiện, các kiểm thử đã chạy, những trường hợp chưa xác minh và công việc cần tiếp tục trong Dev Note.
 \end{itemize}
 
-\subsection{Phát triển và mở rộng dự án trong giai đoạn sau}
+\noindent\textbf{Khó khăn:} Thiết bị ban đầu có 8 GB RAM, dễ quá tải khi chạy đồng thời các công cụ phát triển và kiểm thử. Báo cáo ngày 29/07 ghi nhận máy bị treo khi mở dự án cũ; trong giai đoạn sau, nhật ký phát triển cũng ghi nhận một số lần kiểm thử backend gặp vấn đề về bộ nhớ. Ngoài ra, việc duy trì ngữ cảnh và tính nhất quán giữa đặc tả, kế hoạch và mã nguồn khi sử dụng AI đòi hỏi phải chia nhỏ công việc và kiểm tra lại kết quả.
 
-\draftnote{CẦN BỔ SUNG: Đối chiếu nhật ký công việc hằng ngày (buổi sáng và buổi chiều) để mô tả chính xác nội dung thực hành từ tuần 7 đến tuần 13, phạm vi chức năng và kết quả đã ghi nhận. Chưa khẳng định hoàn thành, nghiệm thu hoặc triển khai bất kỳ chức năng nào khi chưa có minh chứng.}
+Trong quá trình hội nhập, em còn hỗ trợ hai thực tập sinh mới làm quen với quy trình phát triển phần mềm và cách ứng dụng AI. Hoạt động này giúp em luyện tập cách giải thích kiến thức phù hợp với nền tảng của người nghe. Em cũng tham gia các buổi seminar và tìm hiểu tài liệu học tập về AI. Trong các buổi trao đổi và tổng kết, em cùng các thực tập sinh thảo luận về công nghệ mới, học hỏi và chia sẻ kinh nghiệm, thử nghiệm các phương pháp làm việc khác nhau để cải tiến quy trình theo tinh thần Kaizen.
 
-\subsection{Kết quả thực hành}
+\subsection{Kết quả và giới hạn kiểm chứng}
 
-Thông qua các bài tập và quá trình thực hành, em tích lũy kinh nghiệm phát triển ứng dụng web, tổ chức đặc tả và nhật ký phát triển, phân tích yêu cầu thay đổi và kiểm soát chất lượng mã nguồn. Em nhận thấy AI có thể hỗ trợ giảm công việc lặp lại nhưng không thay thế trách nhiệm xác minh yêu cầu, đánh giá mã nguồn và kiểm thử của người phát triển.
+Lịch sử nhánh training tại commit \texttt{d988fbd} có 356 commit thuộc thời gian thực tập (27/07--26/10/2026), trong đó có 318 commit không phải merge và 38 merge commit. Bảng \ref{tab:weekly-commits} trình bày số commit theo tuần, tính theo thời điểm tác giả tạo commit (author date, UTC+7). Hai commit có trước kỳ thực tập không được tính. Số liệu phản ánh lịch sử quản lý phiên bản, không phải số chức năng hoàn thành hay thước đo năng suất cá nhân.
+
+\begin{table}[htbp]
+\centering
+\caption{Thống kê commit Java-CoBan theo tuần thực tập}
+\label{tab:weekly-commits}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+\textbf{Tuần} & \textbf{Thời gian (2026)} & \textbf{Tổng} & \textbf{Merge} & \textbf{Non-merge} \\
+\midrule
+1 & 27/07--02/08 & 0 & 0 & 0 \\
+2 & 03/08--09/08 & 0 & 0 & 0 \\
+3 & 10/08--16/08 & 1 & 0 & 1 \\
+4 & 17/08--23/08 & 55 & 2 & 53 \\
+5 & 24/08--30/08 & 40 & 0 & 40 \\
+6 & 31/08--06/09 & 41 & 1 & 40 \\
+7 & 07/09--13/09 & 22 & 4 & 18 \\
+8 & 14/09--20/09 & 14 & 1 & 13 \\
+9 & 21/09--27/09 & 40 & 0 & 40 \\
+10 & 28/09--04/10 & 31 & 3 & 28 \\
+11 & 05/10--11/10 & 44 & 8 & 36 \\
+12 & 12/10--18/10 & 50 & 13 & 37 \\
+13 & 19/10--25/10 & 17 & 5 & 12 \\
+Ngày cuối & 26/10 & 1 & 1 & 0 \\
+\midrule
+\textbf{Tổng} & & \textbf{356} & \textbf{38} & \textbf{318} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Các nhật ký phát triển cung cấp thêm bằng chứng về một số phạm vi kiểm thử cụ thể. Chẳng hạn, ngày 16/10, nhóm kiểm thử thư viện, thông báo và xếp lớp lần lượt đạt 339/339, 103/103 và 25/25 ca kiểm thử trong phạm vi bảo trì, nhưng toàn bộ bộ kiểm thử backend tại lần chạy đó vẫn còn lỗi ngoài phạm vi xử lý. Ngày 22/10, Dev Note về thiết kế lại giao diện sổ đầu bài ghi nhận 25 ca kiểm thử tập trung đạt yêu cầu, cùng với lint, build và Storybook; kiểm tra trình duyệt và API thực tế chưa được xác minh. Các số liệu này được trích từ Dev Note, không phải kết quả kiểm thử lại tại thời điểm viết báo cáo (Phạm, 2026d).
+
+Qua dự án, em đã thực hành phát triển ứng dụng web có nhiều nhóm nghiệp vụ, quản lý thay đổi yêu cầu, tổ chức tài liệu và kiểm soát chất lượng mã nguồn. Em cũng nhận thấy cần phân biệt giữa việc đã hiện thực một chức năng, kiểm thử đạt trong phạm vi nhất định và xác nhận hệ thống sẵn sàng sử dụng. Dự án dừng ở phạm vi bài tập; báo cáo không khẳng định sản phẩm đã được nghiệm thu hoặc đưa vào vận hành thực tế.

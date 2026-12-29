@@ -1,0 +1,11 @@
+\begin{tikzpicture}[appbox/.style={draw=black!65,rounded corners=2pt,fill=blue!4,align=center,minimum height=11mm,text width=36mm,font=\small},link/.style={-{Latex[length=2mm]},thick,draw=black!65}]
+\node[appbox,text width=55mm] (app) at (0,0) {Ứng dụng học tiếng Anh};
+\node[appbox] (vocab) at (-4.8,-1.7) {Quản lý bộ từ vựng};
+\node[appbox] (sessions) at (0,-1.7) {Quản lý phiên học};
+\node[appbox] (ipa) at (4.8,-1.7) {Hỗ trợ phiên âm IPA};
+\node[appbox,fill=gray!8,text width=29mm] (folder) at (-4.8,-3.4) {Thư mục /\\bộ từ vựng};
+\node[appbox,fill=gray!8,text width=25mm] (cards) at (-1.5,-3.4) {Flashcard};
+\node[appbox,fill=gray!8,text width=25mm] (quiz) at (1.5,-3.4) {Trắc nghiệm};
+\draw[link] (app) -- (vocab); \draw[link] (app) -- (sessions); \draw[link] (app) -- (ipa);
+\draw[link] (vocab) -- (folder); \draw[link] (sessions) -- (cards); \draw[link] (sessions) -- (quiz);
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[box/.style={draw=black!65,rounded corners=2pt,fill=blue!4,align=center,minimum height=19mm,text width=26mm,font=\scriptsize,inner sep=2pt},root/.style={box,text width=64mm,minimum height=11mm,font=\small},link/.style={draw=black!65}]
+\node[root] (r) at (0,0) {\textbf{Hệ thống quản lý học sinh}\\(Java-CoBan)};
+\node[box] (v0) at (-6.24,-2.25) {\textbf{V1 -- Nền tảng}\\Học sinh, xác thực, CSV};
+\node[box] (v1) at (-3.12,-2.25) {\textbf{V2 -- Học vụ}\\Năm học, lớp, điểm danh, sổ điểm};
+\node[box] (v2) at (0.0,-2.25) {\textbf{V3 -- Mở rộng}\\Xếp lớp, TKB, sổ đầu bài, thông báo};
+\node[box] (v3) at (3.12,-2.25) {\textbf{V4 -- AI lập lịch}\\Gợi ý thời khóa biểu};
+\node[box] (v4) at (6.24,-2.25) {\textbf{V5 -- Thư viện}\\Sách, thẻ, mượn trả, tiền phạt};
+\coordinate (bus) at (0,-0.95);
+\draw[link] (r.south) -- (bus);
+\draw[link] (v0.north |- bus) -- (v4.north |- bus);
+\foreach \i in {0,...,4}{\draw[link] (v\i.north |- bus) -- (v\i.north);}
+\end{tikzpicture}

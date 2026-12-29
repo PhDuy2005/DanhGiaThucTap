@@ -1,0 +1,14 @@
+\begin{tikzpicture}[head/.style={draw=black!65,fill=blue!5,rounded corners=2pt,text width=34mm,align=center,font=\small,minimum height=10mm,inner sep=2pt}, detail/.style={draw=black!50,rounded corners=2pt,text width=80mm,align=left,font=\small,minimum height=10mm,inner sep=3pt},link/.style={draw=black!65}]
+\node[head,text width=50mm] (root) at (-2.9,0) {\textbf{V2 -- Học vụ}};
+\node[head] (h0) at (-3.5,-1.45) {\textbf{Danh mục học vụ}}; \node[detail] (d0) at (2.65,-1.45) {Năm học, học kỳ, khối, lớp, môn học}; \draw[link] (h0.east) -- (d0.west);
+\node[head] (h1) at (-3.5,-2.67) {\textbf{Học sinh và giáo viên}}; \node[detail] (d1) at (2.65,-2.67) {Xếp lớp, phân công giảng dạy}; \draw[link] (h1.east) -- (d1.west);
+\node[head] (h2) at (-3.5,-3.8899999999999997) {\textbf{Điểm danh}}; \node[detail] (d2) at (2.65,-3.8899999999999997) {Ghi nhận và xem lịch sử điểm danh}; \draw[link] (h2.east) -- (d2.west);
+\node[head] (h3) at (-3.5,-5.11) {\textbf{Sổ điểm}}; \node[detail] (d3) at (2.65,-5.11) {Nhập điểm, yêu cầu sửa điểm, tính điểm}; \draw[link] (h3.east) -- (d3.west);
+\node[head] (h4) at (-3.5,-6.33) {\textbf{Kết quả học tập}}; \node[detail] (d4) at (2.65,-6.33) {Bảng điểm, tổng hợp, quản lý thi lại}; \draw[link] (h4.east) -- (d4.west);
+\coordinate (sp) at (-6.1,-0.65); \draw[link] (root.south) -- ++(0,-0.14) -| (sp) -- (sp |- h4.west);
+\draw[link] (sp |- h0.west) -- (h0.west);
+\draw[link] (sp |- h1.west) -- (h1.west);
+\draw[link] (sp |- h2.west) -- (h2.west);
+\draw[link] (sp |- h3.west) -- (h3.west);
+\draw[link] (sp |- h4.west) -- (h4.west);
+\end{tikzpicture}

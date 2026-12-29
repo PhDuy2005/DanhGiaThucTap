@@ -1,0 +1,11 @@
+\begin{tikzpicture}[appbox/.style={draw=black!65,rounded corners=2pt,fill=blue!4,align=center,minimum height=12mm,text width=43mm,font=\small},planned/.style={appbox,dashed,fill=gray!5},link/.style={-{Latex[length=2mm]},thick,draw=black!65}]
+\node[appbox,text width=65mm] (title) at (0,0) {Hệ thống quản lý tri thức (KMS)};
+\node[planned] (org) at (-4.9,-1.8) {Tổ chức / nhóm\\Quyền truy cập};
+\node[planned] (doc) at (0,-1.8) {Tài liệu Markdown\\Thư mục, lịch sử phiên bản};
+\node[planned] (search) at (4.9,-1.8) {Tìm kiếm kết hợp\\Từ khóa và vector};
+\draw[link,dashed] (title) -- (org); \draw[link,dashed] (title) -- (doc); \draw[link,dashed] (title) -- (search);
+\node[font=\small\bfseries] at (0,-3.1) {Phạm vi nền tảng đã ghi nhận trong Dev Note};
+\node[appbox,text width=58mm] (be) at (-3.6,-4.45) {Spring Boot + MySQL\\Plan 001: FULL\_VERIFIED\\(phạm vi nền tảng)};
+\node[appbox,text width=58mm,fill=gray!8] (fe) at (3.6,-4.45) {Next.js + mock API\\Plan 002: PARTIAL\\(giao diện và màn hình)};
+\node[font=\footnotesize,align=center] at (0,-5.75) {Nét đứt: phạm vi thiết kế, không xác nhận đã hiện thực.};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[head/.style={draw=black!65,fill=blue!5,rounded corners=2pt,text width=34mm,align=center,font=\small,minimum height=10mm,inner sep=2pt}, detail/.style={draw=black!50,rounded corners=2pt,text width=80mm,align=left,font=\small,minimum height=10mm,inner sep=3pt},link/.style={draw=black!65}]
+\node[head,text width=50mm] (root) at (-2.9,0) {\textbf{V4 -- Hỗ trợ lập lịch}};
+\node[head] (h0) at (-3.5,-1.45) {\textbf{Chuẩn bị dữ liệu}}; \node[detail] (d0) at (2.65,-1.45) {Phân công, nhu cầu tiết học, ràng buộc, tiết khóa}; \draw[link] (h0.east) -- (d0.west);
+\node[head] (h1) at (-3.5,-2.67) {\textbf{Sinh đề xuất}}; \node[detail] (d1) at (2.65,-2.67) {Spring AI và đầu ra có cấu trúc}; \draw[link] (h1.east) -- (d1.west);
+\node[head] (h2) at (-3.5,-3.8899999999999997) {\textbf{Kiểm tra đề xuất}}; \node[detail] (d2) at (2.65,-3.8899999999999997) {Kiểm tra ràng buộc, chẩn đoán lỗi}; \draw[link] (h2.east) -- (d2.west);
+\node[head] (h3) at (-3.5,-5.11) {\textbf{Rà soát và áp dụng}}; \node[detail] (d3) at (2.65,-5.11) {Xem xét, phê duyệt và thực thi đề xuất}; \draw[link] (h3.east) -- (d3.west);
+\coordinate (sp) at (-6.1,-0.65); \draw[link] (root.south) -- ++(0,-0.14) -| (sp) -- (sp |- h3.west);
+\draw[link] (sp |- h0.west) -- (h0.west);
+\draw[link] (sp |- h1.west) -- (h1.west);
+\draw[link] (sp |- h2.west) -- (h2.west);
+\draw[link] (sp |- h3.west) -- (h3.west);
+\end{tikzpicture}

@@ -1,25 +1,43 @@
-\section{Hội nhập kỹ thuật (tuần 1–2)}
+\section{Hội nhập kỹ thuật (tuần 1--2)}
 
-\subsection{Tìm hiểu AI, kỹ năng lập trình và công cụ}
+\subsection{Tìm hiểu công cụ và quy trình phát triển phần mềm}
 
-\noindent\textbf{Thời gian:} 3 ngày.
+\noindent\textbf{Thời gian:} 28--31/07/2026.
 
-\noindent\textbf{Nội dung:} Tìm hiểu quy trình lập trình, các quy chuẩn chất lượng, GitLab, Jira, ChatOps, quy trình kiểm thử và công cụ kiểm tra mã nguồn; tiếp cận cách sử dụng AI trong phát triển phần mềm.
+\noindent\textbf{Nội dung:} Ôn tập Git, thực hiện bài tập và bài kiểm tra Unit Test, tìm hiểu Jira và quy trình kiểm soát chất lượng mã nguồn. Tiếp cận cách sử dụng GitLab, ChatOps và AI trong quá trình phát triển phần mềm.
 
-\noindent\textbf{Kết quả:} Củng cố kiến thức Git và kiểm thử từ học phần SE113; tìm hiểu cách ghi nhận công việc trên Jira, liên lạc nội bộ và bước đầu xây dựng bộ skills cho AI Agent.
+\noindent\textbf{Kết quả:} Củng cố kiến thức Git và kiểm thử từ học phần SE113; tìm hiểu cách ghi nhận công việc trên Jira, trao đổi nội bộ và bước đầu xây dựng hướng dẫn (skills) cho AI Agent.
 
-\subsection{Ứng dụng AI trong phát triển phần mềm – bài tập 1}
+\subsection{Ứng dụng AI trong phát triển phần mềm -- bài tập 1}
 
-\noindent\textbf{Thời gian:} 8 giờ.
+\noindent\textbf{Thời gian:} 30--31/07/2026; thời lượng thực hiện bài tập khoảng 8 giờ.
 
-\noindent\textbf{Nội dung:} Phát triển ứng dụng gồm trang giới thiệu, đăng nhập và đăng ký sử dụng mock API; bổ sung backend FastAPI cho xác thực cơ bản trong thời gian còn lại.
+\noindent\textbf{Nội dung:} Phát triển ứng dụng đơn giản gồm trang giới thiệu, đăng nhập và đăng ký sử dụng mock API. Trong thời gian còn lại, em bổ sung backend FastAPI phục vụ xác thực cơ bản. Hình \ref{fig:auth-app} mô tả phạm vi chức năng của bài tập.
 
-\noindent\textbf{Kết quả:} Thực hành khởi tạo dự án frontend; sử dụng lint, Checkstyle và PMD để kiểm tra mã nguồn do AI sinh ra; bước đầu tiếp cận AI-DLC và quản lý token.
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/01-auth-app}
+\caption{Sơ đồ chức năng bài tập ứng dụng web cơ bản}
+\label{fig:auth-app}
+{\footnotesize Nguồn: Tổng hợp từ nhật ký thực tập và nội dung bài tập.\par}
+\end{figure}
 
-\subsection{Ứng dụng AI trong phát triển phần mềm – bài tập 2}
 
-\noindent\textbf{Thời gian:} 40 giờ làm việc.
+\noindent\textbf{Kết quả:} Thực hành khởi tạo ứng dụng frontend và sử dụng AI hỗ trợ lập trình. Em tìm hiểu cách kết hợp các công cụ kiểm tra mã nguồn như lint, Checkstyle và PMD để hạn chế việc phải rà soát thủ công toàn bộ mã nguồn do AI tạo sinh; bước đầu tiếp cận AI-DLC và quản lý token.
 
-\noindent\textbf{Nội dung:} Phát triển ứng dụng học tiếng Anh gồm quản lý phiên học, flashcard, trắc nghiệm, quản lý bộ từ vựng theo thư mục và hỗ trợ phiên âm IPA. Tổ chức quá trình làm việc với AI Agent theo các vai trò BA, BE, FE và QC.
+\subsection{Ứng dụng AI trong phát triển phần mềm -- bài tập 2}
 
-\noindent\textbf{Kết quả:} Thực hành lưu trữ tập trung tài liệu đặc tả, kế hoạch và nhật ký phát triển; xây dựng workflow làm việc với AI Agent; tìm hiểu các vấn đề kỹ thuật và bảo mật khi sử dụng AI.
+\noindent\textbf{Thời gian:} 03--07/08/2026 (khoảng 40 giờ làm việc).
+
+\noindent\textbf{Nội dung:} Phát triển bài tập ứng dụng học tiếng Anh, với phạm vi gồm quản lý phiên học, flashcard, trắc nghiệm, tổ chức bộ từ vựng theo thư mục và hỗ trợ phiên âm IPA. Quá trình thực hiện được chia thành các công việc viết đặc tả, cấu hình backend, triển khai backend, thiết kế giao diện và triển khai frontend. Em thử nghiệm cách tổ chức công việc với AI Agent theo các vai trò BA, BE, FE và QC; đây là các vai trò trong quy trình thực hành, không phải các vị trí nhân sự riêng của một dự án khách hàng. Hình \ref{fig:english-app} khái quát các nhóm chức năng của bài tập.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/02-english-app}
+\caption{Sơ đồ chức năng bài tập ứng dụng học tiếng Anh}
+\label{fig:english-app}
+{\footnotesize Nguồn: Tổng hợp từ nhật ký thực tập và nội dung bài tập.\par}
+\end{figure}
+
+
+\noindent\textbf{Kết quả:} Theo báo cáo ngày 07/08, công việc triển khai frontend được ghi nhận đạt 100\% theo kế hoạch bài tập; backend đã được ghi nhận đạt 100\% vào ngày 06/08. Qua bài tập, em rèn luyện cách viết đặc tả trước khi lập trình, lưu trữ tập trung tài liệu và nhật ký phát triển, tổ chức workflow với AI Agent và tìm hiểu những vấn đề kỹ thuật, bảo mật khi sử dụng AI. Các tỷ lệ trên là tiến độ tự báo cáo, không phải kết quả nghiệm thu độc lập.

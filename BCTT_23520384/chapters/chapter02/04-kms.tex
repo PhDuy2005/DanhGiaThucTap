@@ -1,0 +1,39 @@
+\section{Bài tập quản lý tài liệu và tri thức nội bộ (KMS)}
+
+\subsection{Mô tả bài tập và định hướng thiết kế}
+
+\noindent\textbf{Thời gian:} 22--26/10/2026.
+
+Trong những ngày cuối kỳ thực tập, em bắt đầu một bài tập mới về hệ thống quản lý tri thức nội bộ (Enterprise Knowledge Management System -- KMS). Bài tập hướng đến quản lý nội dung tri thức theo nhóm, hỗ trợ soạn thảo bằng Markdown, tổ chức tài liệu và kiểm soát quyền truy cập. Công nghệ được xác định trong tài liệu dự án gồm Spring Boot, Next.js và MySQL. Tìm kiếm kết hợp từ khóa và vector là định hướng thiết kế, chưa phải chức năng được xác nhận đã hiện thực trong kỳ thực tập (Phạm, 2026e, 2026f). Hình \ref{fig:kms-overview} phân biệt phạm vi định hướng thiết kế với kết quả triển khai nền tảng đã ghi nhận.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/diagrams/05-kms}
+\caption{Phạm vi thiết kế và triển khai nền tảng của KMS}
+\label{fig:kms-overview}
+{\footnotesize Nguồn: Tổng hợp từ Phạm (2026e, 2026f).\par}
+\end{figure}
+
+
+\subsection{Quá trình thực hiện và kết quả}
+
+Theo báo cáo hằng ngày, em bắt đầu viết đặc tả vào ngày 22/10, tiếp tục viết đặc tả và cấu hình dự án ngày 23/10. Công việc xác thực và phân quyền được ghi trong kế hoạch ngày tiếp theo, không phải kết quả đã hoàn thành ngày 23/10.
+
+Ngày 26/10 không có báo cáo hằng ngày trong tập nhật ký đã lưu. Tuy nhiên, Dev Note của KMS ghi nhận kết quả thực hiện hai kế hoạch trong giai đoạn này như sau:
+
+\begin{table}[htbp]
+\centering
+\caption{Kết quả ghi nhận trong Dev Note của KMS}
+\label{tab:kms-status}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.24\textwidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Ngày} & \textbf{Phạm vi} & \textbf{Kết quả kiểm chứng} \\
+\midrule
+23/10 & Plan 001: nền tảng backend & FULL\_VERIFIED trong phạm vi nền tảng; 82 ca kiểm thử đạt, các kiểm tra Checkstyle, PMD, build, JaCoCo, Modulith và MySQL đạt. \\
+26/10 & Plan 002: giao diện dùng chung, mock API và màn hình & PARTIAL; 26/26 ca unit/component/mock và 6/6 ca E2E đạt; lint, typecheck và build đạt. Vẫn còn các trường hợp nghiệm thu chưa được bao phủ. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Kết quả:} Em vận dụng kinh nghiệm tổ chức tài liệu, lập kế hoạch và thiết lập môi trường phát triển từ bài tập Java-CoBan để bắt đầu một dự án mới. Do thời gian thực hiện ngắn, kết quả giới hạn ở nền tảng backend và một phần frontend sử dụng mock API. Chưa có bằng chứng xác nhận hoàn thiện chức năng xác thực, phân quyền hoặc tìm kiếm kết hợp; dự án chưa được triển khai lên môi trường vận hành.
