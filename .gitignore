@@ -1,0 +1,9 @@
+BCTT_23520384/build/*
+!BCTT_23520384/build/main.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# Office temporary files
+~$*
