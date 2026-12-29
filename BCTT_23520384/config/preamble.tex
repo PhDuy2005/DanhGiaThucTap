@@ -1,0 +1,52 @@
+% Adapted from EduMate-Report/config/preamble.tex (d91cb76dc36bdf43a59fcbc70a5552441b9274e5).
+% Compiler: pdfLaTeX (vntex), like DA2.
+\usepackage[utf8]{inputenc}
+\usepackage{vntex}
+\usepackage[left=3cm,right=2cm,top=2.8cm,bottom=2.5cm,headheight=36pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.35}
+\setlength{\parindent}{1cm}
+\setlength{\parskip}{0pt}
+\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{booktabs,array,tabularx,longtable,multirow}
+\usepackage{caption,float,enumitem,needspace}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds}
+\usepackage{listings}
+\lstset{basicstyle=\small\ttfamily,breaklines=true,frame=single,showstringspaces=false,numbers=left,numberstyle=\tiny,columns=fullflexible,keepspaces=true}
+\usepackage[ruled,vlined,linesnumbered]{algorithm2e}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+% BCTT keeps APA formatting as requested by the original BCTT template.
+% References are still a draft; entries are maintained in backmatter/references.tex.
+\usepackage{xurl}
+\usepackage[unicode,hidelinks]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Báo cáo thực tập doanh nghiệp},pdfauthor={Phạm Trần Khánh Duy}}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+\AtBeginDocument{%
+ \renewcommand{\contentsname}{MỤC LỤC}%
+ \renewcommand{\listfigurename}{DANH MỤC HÌNH ẢNH}%
+ \renewcommand{\listtablename}{DANH MỤC BẢNG BIỂU}%
+}
+\renewcommand{\chaptername}{Chương}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\newcommand{\reportPageStyle}{%
+ \fancyhf{}%
+ \fancyhead[L]{\includegraphics[width=8mm]{figures/uit-logo.png}\hspace{2mm}\begin{tabular}[b]{@{}l@{}}\small\textbf{Trường Đại học Công nghệ Thông tin -- ĐHQG-HCM}\\\small Khoa Công nghệ Phần mềm\end{tabular}}%
+ \fancyfoot[L]{\footnotesize Thực tập doanh nghiệp -- \companyName}%
+ \fancyfoot[R]{\footnotesize Trang \thepage}%
+ \renewcommand{\headrulewidth}{0.3pt}%
+ \renewcommand{\footrulewidth}{0.3pt}%
+}
+\pagestyle{fancy}
+\reportPageStyle
+\fancypagestyle{plain}{\reportPageStyle}
+\newcommand{\frontchapter}[1]{\chapter*{#1}\phantomsection\addcontentsline{toc}{chapter}{#1}}
+% Remove after the missing internship facts are confirmed.
+\newcommand{\draftnote}[1]{\par\noindent\begingroup\setlength{\fboxsep}{5pt}\colorbox{yellow!20}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small\textbf{#1}}}\endgroup\par}

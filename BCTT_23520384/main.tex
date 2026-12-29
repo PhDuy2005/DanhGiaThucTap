@@ -1,0 +1,31 @@
+% !TeX program = pdflatex
+\documentclass[12pt,a4paper]{report}
+\input{config/metadata}
+\input{config/preamble}
+% DEBUG: \includeonly{chapters/chapter02/index}
+\begin{document}
+\hypersetup{pageanchor=false}
+\input{frontmatter/cover}
+\pagenumbering{roman}
+\hypersetup{pageanchor=true}
+\input{frontmatter/preface}
+\input{frontmatter/acknowledgements}
+\tableofcontents
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{\listfigurename}
+\listoffigures
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{\listtablename}
+\listoftables
+\clearpage
+\input{frontmatter/abbreviations}
+\clearpage
+\pagenumbering{arabic}
+\include{chapters/chapter01/index}
+\include{chapters/chapter02/index}
+\include{chapters/chapter03/index}
+\input{backmatter/learning-outcomes}
+\input{backmatter/references}
+\end{document}
